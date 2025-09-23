@@ -1,6 +1,4 @@
-// models/ProjectModel.ts
 
-// Define and export the types first
 export type Priority = "High" | "Medium" | "Low";
 export type Status = "In Progress" | "Completed" | "Pending";
 
@@ -18,8 +16,8 @@ export interface ProjectDetails {
   createdOn: string;
   startOn: string;
   dueDate: string;
-  priority: Priority;  // Using the exported type
-  status: Status;      // Using the exported type
+  priority: Priority;  
+  status: Status;      
   createdBy: Member;
   tags: Member[];
   teamMembers: Member[];

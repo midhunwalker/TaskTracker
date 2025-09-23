@@ -3,15 +3,15 @@ import React from "react";
 interface CircleImageProps {
   src: string;
   alt?: string;
-  size?: number;       // default size in pixels
-  border?: boolean;    // show border or not
-  className?: string;  // allow custom styling
+  size?: number;       
+  border?: boolean;    
+  className?: string;  
 }
 
 const CircleImage: React.FC<CircleImageProps> = ({
   src,
   alt = "Profile Image",
-  size = 64,
+  size = "",
   border = false,
   className = "",
 }) => {

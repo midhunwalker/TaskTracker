@@ -1,9 +1,14 @@
 import React from "react";
 import { Pencil } from "lucide-react";
 
-const EditUserSvgIcon: React.FC = () => {
+interface EditUserSvgIconProps {
+  active?: boolean;
+  onClick?: () => void;
+}
+
+const EditUserSvgIcon: React.FC<EditUserSvgIconProps> = ({ active = false, onClick }) => {
   return (
-    <div className="relative inline-block">
+    <div className="relative inline-block mr-1 " onClick={onClick}>
       {/* Main User Icon */}
       <svg
         width="32"
@@ -11,7 +16,7 @@ const EditUserSvgIcon: React.FC = () => {
         viewBox="0 0 32 32"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
-        className="bg-sky-500 rounded"
+        className=" rounded"
       >
         {/* User Head */}
         <circle
@@ -23,21 +28,24 @@ const EditUserSvgIcon: React.FC = () => {
           fill="none"
         />
 
-        {/* Shoulders Arc - shifted more to the left */}
+        {/* Shoulders Arc */}
         <path
-  d="M8 23.5 A8 8 0 0 1 24 23.5"
-  stroke="white"
-  strokeWidth="1"
-  fill="none"
-  strokeLinecap="round"
-/>
+          d="M8 23.5 A8 8 0 0 1 24 23.5"
+          stroke="white"
+          strokeWidth="1"
+          fill="none"
+          strokeLinecap="round"
+        />
       </svg>
 
-      {/* Pencil Icon positioned at bottom right */}
+      {/* Pencil Icon */}
       <Pencil
-        size={14.5}
-        className="absolute bottom-0 right-0 text-white bg-sky-500 rounded-full p-[2px] shadow"
-      />
+          size={14.5}
+          className={`absolute bottom-0 right-0 rounded-full p-[2px] mb-1 transition-colors 
+            ${active ? "bg-[#0085C8]" : "bg-[#00A0E3]"} 
+            group-hover:bg-[#0085C8]`}
+        />
+
     </div>
   );
 };

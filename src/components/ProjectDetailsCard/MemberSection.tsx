@@ -7,13 +7,15 @@ import DetailRow from "./DetailRow";
 interface MemberSectionProps {
   title: string;
   members: Member[];
-  gridCols?: number; // optional, defaults to 2
+  gridCols?: number; 
+  className?: string;  
 }
 
 const MemberSection: React.FC<MemberSectionProps> = ({
   title,
   members,
-  gridCols = 2,
+  gridCols = 3,
+  className,
 }) => {
   // Explicit mapping for supported Tailwind grid classes
   const gridClassMap: Record<number, string> = {
@@ -27,11 +29,12 @@ const MemberSection: React.FC<MemberSectionProps> = ({
 
   return (
     <DetailRow
+    className={className}
       label={title}
       value={
-        <div className={`grid ${gridClass} gap-2`}>
+        <div className={`grid ${gridClass} gap-[10px] bg-white w-auto h-auto`}>
           {members.map((m) => (
-            <BadgeWithAvatar key={m.id} member={m} className="w-full" />
+            <BadgeWithAvatar key={m.id} member={m} className="py-2 px-3" />
           ))}
           <AddNewButton />
         </div>

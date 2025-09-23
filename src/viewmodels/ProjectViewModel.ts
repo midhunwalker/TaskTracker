@@ -1,4 +1,4 @@
-// viewmodels/ProjectViewModel.ts
+
 import type { ProjectDetails, Priority, Status } from '../models/ProjectModel';
 
 

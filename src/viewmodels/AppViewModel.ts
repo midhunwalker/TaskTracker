@@ -1,13 +1,14 @@
-// viewmodels/AppViewModel.ts
+
 import type { ProjectDetails } from "../models/ProjectModel";
 
-// ✅ import actual images from src/assets/avatars
+
 import arjun from "../assets/avatars/arjun.jpeg";
 import divya from "../assets/avatars/divya.jpeg";
 import karthik from "../assets/avatars/karthik.jpeg";
 import neha from "../assets/avatars/neha.jpeg";
 import vivek from "../assets/avatars/vivek.jpeg";
-import placeholder from "../assets/avatars/placeholder.jpeg"; // add a placeholder file here
+import placeholder from "../assets/avatars/placeholder.jpeg"; 
+import dysonImage from "../assets/avatars/dysonImage.png"
 
 export class AppViewModel {
   getProjectData(): ProjectDetails {
@@ -28,7 +29,7 @@ export class AppViewModel {
       ],
       teamMembers: [
         { id: 4, name: "Karthik Reddy", avatar: karthik },
-        { id: 5, name: "Rahul Nair", avatar: placeholder }, // ✅ fallback
+        { id: 5, name: "Rahul Nair", avatar: placeholder },
       ],
       teamLeads: [
         { id: 6, name: "Vivek Krishnan", avatar: vivek },
@@ -38,12 +39,12 @@ export class AppViewModel {
         name: "Arjun Mohan",
         avatar: arjun,
       },
-      description: "This is the project description where details are explained clearly.",
+      description: "Donec non sem sit amet mi hendrerit ultrices quis ac sem. Quisque vitae elit nunc. Maecenas dictum sed eros fermentum convallis. Pellentesque porta mauris eu nisi dignissim, ut convallis massa finibus. Vivamus tempor, quam facilisis molestie euismod, ante augue cursus lacus, sit amet facilisis dui tortor fermentum felis. Mauris quis tortor in enim molestie dictum id nec sem. Integer vehicula eleifend sem, ut molestie ligula pharetra vitae. In hac habitasse platea dictumst. Nullam mollis, mi at luctus eleifend, velit tortor tincidunt urna, id volutpat lorem mi eget orci.",
     };
   }
 
   getAvatarUrl(): string {
-    return placeholder; 
+    return dysonImage; 
   }
 
   getTimeSpentData(): { spentHours: number; totalHours: number } {

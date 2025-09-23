@@ -2,10 +2,13 @@
 export default {
   content: [
     "./index.html",
-    "./src/**/*.{js,ts,jsx,tsx}", // This includes .tsx files
+    "./src/**/*.{js,ts,jsx,tsx}",
   ],
   theme: {
-    extend: {},
+    extend: {fontFamily: {
+      poppins: ['Poppins', 'sans-serif'],
+    },
+  },
   },
   plugins: [],
 }

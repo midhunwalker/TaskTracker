@@ -6,28 +6,28 @@ interface TaskDetailsCardProps {
 }
 
 const TaskDetailsCard: React.FC<TaskDetailsCardProps> = ({ completed, total }) => {
-  const progress = (completed / total) * 100;
+  
 
   return (
-    <div className="border border-blue-300 rounded-md p-4 w-40 shadow-sm">
-      <h2 className="text-blue-500 text-sm font-semibold">Task Details</h2>
+    <div className="px-[27px] py-[20px]
+    w-[220px] h-[fit] border border-[#00A0E3] rounded-[5px]  flex flex-col justify-between 
+    ">
+      <h2 className="w-fit h-[11px] opacity-100 rotate-0 text-[#00A0E3] text-[16px] leading-[16px] tracking-[0.08em] font-medium font-[Poppins] text-center">
+  Task Details</h2>
 
-      <div className="mt-3">
-        <p className="text-blue-400 text-xs">Task Done</p>
+  <div className="opacity-100 rotate-0 mt-[55px] w-[166px] h-[74px] flex flex-col gap-3">
+      <p className="text-[#00A0E3] text-[14px]">Task Done</p>
 
-        <div className="flex items-end gap-1">
-          <span className="text-blue-500 font-bold text-lg">{completed}</span>
-          <span className="text-blue-400 font-semibold">/</span>
-          <span className="text-blue-400 font-bold">{total}</span>
-          <span className="ml-1 text-blue-400 text-xs">Completed</span>
-        </div>
+      <div className="flex justify-start">
+        <span className="font-[Poppins] font-medium text-[18px] leading-[130%] tracking-[0.08em] text-[#00A0E3]">{completed}</span>
+        <span className="font-[Poppins] font-medium text-[18px] leading-[130%] tracking-[0.08em] text-[#00A0E3]">/</span>
+        <span className="font-[Poppins] font-medium text-[18px] leading-[130%] tracking-[0.08em] text-[#00A0E3]">{total}</span>
+        <span className="font-[Poppins] text-[12px] text-[#00A0E3] ml-1">Completed</span>
       </div>
 
-      {/* Progress bar */}
-      <div className="mt-3 bg-blue-100 h-1 rounded-full">
-        <div
-          className="bg-blue-200 h-1 rounded-full transition-all duration-300"></div>
-      </div>
+      <div className="bg-[#D8F2FD] h-[6px] rounded-full transition-all duration-300"></div>
+    </div>
+
     </div>
   );
 };

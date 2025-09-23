@@ -11,16 +11,16 @@ interface BadgeWithAvatarProps {
 
 const BadgeWithAvatar: React.FC<BadgeWithAvatarProps> = ({
   member,
-  avatarSize = 20,                // default avatar size 32px
-  textClassName = "text-xs text-gray-700",
+  avatarSize = 22,                
+  textClassName = "text-xs text-[#4D4D4D]",
   className = "",
 }) => {
   return (
     <div
-      className={`flex items-center gap-2 bg-gray-100 px-2 py-1 rounded-md ${className}`}
+      className={`flex h-[38px]  items-center w-fit gap-2 bg-[#F3F4F6] rounded-md ${className}`}
     >
       <CircleImage src={member.avatar} alt={member.name} size={avatarSize} />
-      <span className={textClassName}>{member.name}</span>
+      <span className={`${textClassName} whitespace-nowrap`}>{member.name}</span>
     </div>
   );
 };
